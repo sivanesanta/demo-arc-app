@@ -1,0 +1,19 @@
+.venv
+
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files (Contains secrets! Never commit these)
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+override.tf
+*.tfvars
+!example.tfvars
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
